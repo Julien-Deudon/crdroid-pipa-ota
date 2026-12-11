@@ -3,6 +3,12 @@ Build type: Monthly
 Device: Xiaomi Pad 6 (pipa)
 Device maintainer: Julien Deudon
 
+===== 2026-12-11 — crDroid 13.2 (Android 17) =====
+- December 2026 security patch (2026-12-01)
+- Synced with crDroid 17.0 upstream (December 2026 ASB)
+- OTA Updater now points to this project's own feed (updates + changelog)
+- Dropped upstream media.offline (Nothing Camera) commits: they break the 32-bit libcamera_client build and are not used on pipa
+
 ===== 2026-12-09 — crDroid 13.2 (Android 17) =====
 - Added Face Unlock (crDroid FaceUnlock app)
 
