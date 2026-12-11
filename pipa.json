@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "Julien Deudon",
+      "oem": "Xiaomi",
+      "device": "Xiaomi Pad 6",
+      "filename": "crDroidAndroid-17.0-20261209-pipa-v13.2.zip",
+      "download": "https://github.com/Julien-Deudon/crdroid-pipa/releases/download/v13.2/crDroidAndroid-17.0-20261209-pipa-v13.2.zip",
+      "timestamp": 1796812000,
+      "md5": "f2b99ad415437db0ba15da270ea96387",
+      "sha256": "b842c4dce179fdc235b26a7bf68531b006a6962e2783c8fb3bf32dd6aae7e71f",
+      "size": 1528463740,
+      "version": "13.2",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 37,
+      "buildtype": "Monthly",
+      "forum": "https://xdaforums.com/t/rom-17-0-unofficial-crdroid-13-x-xiaomi-pad-6-pipa.4811652/",
+      "gapps": "https://sourceforge.net/projects/nikgapps/files/Releases/Android-17/19-Nov-2026/NikGapps-core-arm64-17-20261119-signed.zip/download",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "",
+      "paypal": "https://ko-fi.com/quasar19414",
+      "telegram": "https://t.me/PAD6Repo",
+      "dt": "https://github.com/MufasaXz/device_xiaomi_pipa/tree/lineage-24.0",
+      "common-dt": "https://github.com/MufasaXz/android_device_xiaomi_sm8250-common/tree/lineage-24.0",
+      "kernel": "https://github.com/SD870/kernel_xiaomi_sm8250/tree/17.rksu-perf"
+    }
+  ]
+}
