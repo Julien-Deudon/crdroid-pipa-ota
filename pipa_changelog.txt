@@ -3,6 +3,12 @@ Build type: Monthly
 Device: Xiaomi Pad 6 (pipa)
 Device maintainer: Julien Deudon
 
+===== 2026-12-12 — crDroid 13.2 (Android 17) =====
+- IMPORTANT: this build switches to private release signing keys. Update from any earlier build normally (OTA or sideload); no data wipe needed. Do not skip it: later builds can only be installed on top of this one or newer
+- Removed the "crDroid needs your help!" donation notification
+- Updater: support for incremental (delta) updates, starting with the next build
+- Desktop mode (freeform windows and taskbar) works out of the box
+
 ===== 2026-12-11 — crDroid 13.2 (Android 17) =====
 - December 2026 security patch (2026-12-01)
 - Synced with crDroid 17.0 upstream (December 2026 ASB)
