@@ -3,6 +3,11 @@ Build type: Monthly
 Device: Xiaomi Pad 6 (pipa)
 Device maintainer: Julien Deudon
 
+===== 2026-12-13 — crDroid 13.2 (Android 17) =====
+- Fixed the Dolby Atmos app crashing on launch (the Dolby audio effect and service were missing from the image)
+- Coming from a build older than 2026-12-12? Install the 2026-12-12 build first, then this one: the 12-12 build switches to my private release keys
+- Incremental (delta) update available from the 2026-12-12 build (about 40 MB instead of 1.5 GB)
+
 ===== 2026-12-12 — crDroid 13.2 (Android 17) =====
 - IMPORTANT: this build switches to private release signing keys. Update from any earlier build normally (OTA or sideload); no data wipe needed. Do not skip it: later builds can only be installed on top of this one or newer
 - Removed the "crDroid needs your help!" donation notification
