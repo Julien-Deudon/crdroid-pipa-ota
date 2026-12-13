@@ -27,5 +27,5 @@ Device maintainer: Julien Deudon
 - First Android 17 (crDroid 13.x) build for the Xiaomi Pad 6
 - Base: LineageOS 24.0 device / common / vendor trees (MufasaXz)
 - Kernel: 4.19.325 (SD870 17.rksu-perf) with native pipa device tree
-- Firmware: OS2.0.20 (radio images bundled in the ZIP)
+- Firmware: OS2.0.19 (radio images bundled in the ZIP)
 - Security patch: 2026-11-01
