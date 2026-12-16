@@ -3,6 +3,10 @@ Build type: Monthly
 Device: Xiaomi Pad 6 (pipa)
 Device maintainer: Julien Deudon
 
+===== 2026-12-16 — crDroid 13.2 (Android 17) =====
+- Updater: the Google apps backup scripts now also run when add-on scripts such as NikGapps are installed, so they should survive future updates. Sideload your Google apps again once after installing this build
+- Incremental (delta) update available from the 2026-12-13 build (about 25 MB instead of 1.5 GB)
+
 ===== 2026-12-13 — crDroid 13.2 (Android 17) =====
 - Fixed the Dolby Atmos app crashing on launch (the Dolby audio effect and service were missing from the image)
 - Coming from a build older than 2026-12-12? Install the 2026-12-12 build first, then this one: the 12-12 build switches to my private release keys
