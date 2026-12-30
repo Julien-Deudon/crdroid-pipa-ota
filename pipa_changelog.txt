@@ -3,6 +3,15 @@ Build type: Monthly
 Device: Xiaomi Pad 6 (pipa)
 Device maintainer: Julien Deudon
 
+===== 2026-12-30 — crDroid 13.2 (Android 17) =====
+- Fixed alarms and timers being silent on the tablet speakers
+- Fixed the screen getting stuck at 120 Hz. Tablets already stuck are reset once after the update
+- Fixed the Xiaomi settings service crashing when the screen wakes up
+- Launcher: new "Home screen grid" setting (5x4, 6x5, 7x5, 8x6)
+- Synced with crDroid 17.0 upstream, including a fix for a graphics crash that should help Salt Player
+- Incremental (delta) update available from the 2026-12-16 build (about 112 MB instead of 1.5 GB)
+- If you installed Google apps, choose the full update: the incremental one needs an unmodified system
+
 ===== 2026-12-16 — crDroid 13.2 (Android 17) =====
 - Updater: the Google apps backup scripts now also run when add-on scripts such as NikGapps are installed, so they should survive future updates. Sideload your Google apps again once after installing this build
 - Incremental (delta) update available from the 2026-12-13 build (about 25 MB instead of 1.5 GB)
